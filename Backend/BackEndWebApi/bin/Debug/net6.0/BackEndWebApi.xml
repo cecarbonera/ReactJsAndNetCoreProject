@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BackEndWebApi</name>
+    </assembly>
+    <members>
+        <member name="M:BackEndWebApi.Controllers.DepartamentoController.Listar">
+            <summary>
+            D - Diretor
+            G - Gerente
+            F - Funcionário 
+            E - Estagiário
+            </summary>
+            <returns>
+             Listagem de dados
+            </returns>
+        </member>
+        <member name="M:BackEndWebApi.Controllers.DepartamentoController.ListarDeptoEmpr">
+            <summary>
+            D - Diretor
+            G - Gerente
+            F - Funcionário 
+            E - Estagiário
+            </summary>
+            <returns>
+             Listagem de dados
+            </returns>
+        </member>
+        <member name="M:BackEndWebApi.Controllers.EmpregadosController.Listar">
+            <summary>
+            D - Diretor
+            G - Gerente
+            F - Funcionário 
+            E - Estagiário
+            </summary>
+            <returns>
+             Listagem de dados
+            </returns>
+        </member>
+        <member name="M:BackEndWebApi.Controllers.UsuariosController.Inserir(BackEndWebApi.Models.UsuariosDTO)">
+            <summary>
+            Inserir o Usuário no banco de Dados
+            </summary>
+            <param name="usuario">Objeto de Dados</param>
+            <returns>Retorno padrão</returns>
+        </member>
+        <member name="M:BackEndWebApi.Controllers.UsuariosController.Login(System.String,System.String)">
+            <summary>
+            Geração do Token do Usuário
+            </summary>
+            <param name="usuario">Usuário</param>
+            <param name="senha">Senha</param>
+            <returns>
+                Dados e token de acesso do usuário
+            </returns>
+        </member>
+    </members>
+</doc>
